@@ -1,6 +1,6 @@
 {
 	"name": "idara-business-hours",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "A lightweight Gutenberg block that displays weekly business hours with a live open-now status and LocalBusiness schema.",
 	"license": "GPL-2.0-or-later",
 	"files": [

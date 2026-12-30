@@ -66,6 +66,11 @@
 	}
 }
 
+/* Two-up field rows in the schema panel: match the gap between single fields. */
+.idara-bh-field-row {
+	margin-bottom: 16px;
+}
+
 /* ── Weekly day rows ─────────────────────────────────────── */
 .idara-bh-day-row {
 	padding: 10px 0;
@@ -117,6 +122,11 @@
 	background: #f6f7f7;
 	border: 1px solid #e0e0e0;
 	border-radius: 6px;
+
+	/* Date + remove-button row: keep it clear of the label field below. */
+	> .components-flex {
+		margin-bottom: 12px;
+	}
 
 	/* Nested inside a padded card, the time fields are narrower still. */
 	.idara-bh-slot input[type="time"] {

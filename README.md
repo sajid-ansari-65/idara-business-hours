@@ -13,7 +13,7 @@ Weekly opening hours with a live "Open now / Closed" status and optional LocalBu
 [![License: GPL v2](https://img.shields.io/badge/license-GPL--2.0-blue?style=flat-square)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 **WordPress.org:** [wordpress.org/plugins/idara-business-hours](https://wordpress.org/plugins/idara-business-hours/)
-**Version:** 1.0.0 · **Requires WP:** 6.5+ · **Requires PHP:** 7.4+ · **License:** GPL-2.0-or-later
+**Version:** 1.0.2 · **Requires WP:** 6.6+ · **Requires PHP:** 7.4+ · **License:** GPL-2.0-or-later
 
 ---
 
@@ -138,7 +138,7 @@ npm install
 
 Found a bug or have a feature idea? [Open an issue](https://github.com/sajid-ansari-65/idara-business-hours/issues).
 
-All pull requests welcome. Please test against WordPress 6.5+ and a block theme before submitting.
+All pull requests welcome. Please test against WordPress 6.6+ and a block theme before submitting.
 
 ---
 

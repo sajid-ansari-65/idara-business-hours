@@ -709,7 +709,7 @@ export default function Edit( { attributes, setAttributes } ) {
 									setAttributes( { streetAddress: v } )
 								}
 							/>
-							<Flex gap={ 2 }>
+							<Flex gap={ 2 } className="idara-bh-field-row">
 								<FlexBlock>
 									<TextControl
 										label={ __(
@@ -739,7 +739,7 @@ export default function Edit( { attributes, setAttributes } ) {
 									/>
 								</FlexBlock>
 							</Flex>
-							<Flex gap={ 2 }>
+							<Flex gap={ 2 } className="idara-bh-field-row">
 								<FlexBlock>
 									<TextControl
 										label={ __(
@@ -778,7 +778,7 @@ export default function Edit( { attributes, setAttributes } ) {
 									setAttributes( { telephone: v } )
 								}
 							/>
-							<Flex gap={ 2 }>
+							<Flex gap={ 2 } className="idara-bh-field-row">
 								<FlexBlock>
 									<TextControl
 										label={ __(

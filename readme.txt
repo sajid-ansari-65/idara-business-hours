@@ -1,9 +1,9 @@
 === Idara Business Hours ===
 Contributors:      sajidansari65
 Tags:              business hours, opening hours, gutenberg block, local seo, fse
-Requires at least: 6.5
-Tested up to:      7.1
-Stable tag:        1.0.1
+Requires at least: 6.6
+Tested up to:      7.2
+Stable tag:        1.0.2
 Requires PHP:      7.4
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -102,6 +102,11 @@ https://github.com/sajid-ansari-65/idara-business-hours
 The `src/` directory contains the unminified JavaScript (ES modules, JSX) and SCSS. Run `npm install && npm run build` to compile.
 
 == Changelog ==
+
+= 1.0.2 =
+* Tested with WordPress 7.2.
+* Now requires WordPress 6.6 or later. The editor script depends on a library that WordPress added in 6.6, so on older versions the block did not load in the editor.
+* Editor: more even spacing between fields in the special hours and LocalBusiness schema panels.
 
 = 1.0.1 =
 * Tested with WordPress 7.1.4.
